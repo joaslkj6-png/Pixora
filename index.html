@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PIXORA – Free Image Converter, Compressor &amp; Resizer</title>
+<meta name="description" content="Convert HEIC, WebP, AVIF, PNG and JPG, compress images to a target size and resize them for social media. Free, private, in your browser.">
+<link rel="canonical" href="https://YOUR-DOMAIN.com/">
+<meta name="theme-color" content="#2563eb">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PIXORA">
+<meta property="og:title" content="PIXORA – Your Images. Any Format. Free."><meta property="og:description" content="Free image converter, compressor and resizer. Processed on your device.">
+<meta property="og:url" content="https://YOUR-DOMAIN.com/"><meta property="og:image" content="https://YOUR-DOMAIN.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "PIXORA", "url": "https://YOUR-DOMAIN.com/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are my images uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser and files never leave your device."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no sign-up and no watermark."}}, {"@type": "Question", "name": "Why did a file fail?", "acceptedAnswer": {"@type": "Answer", "text": "WebP and AVIF are decoded by your browser. Update to a recent Chrome, Edge, Firefox or Safari."}}]}]</script>
+<!-- ADSENSE: paste your real AdSense <script> tag here after approval (see README) -->
+</head><body>
+<header><div class="w"><nav>
+<a class="logo" href="/"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs><rect width="36" height="36" rx="10" fill="url(#g)"/><path d="M7 26l7-9 5 6 3-4 7 7z" fill="#fff"/><circle cx="25" cy="12" r="3" fill="#bfdbfe"/><rect x="7" y="7" width="5" height="5" rx="1" fill="#93c5fd"/></svg><span>PIXORA<small>Your Images. Any Format. Free.</small></span></a>
+<div class="tabs" id="tabs"></div>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="es">Español</option><option value="pt">Português</option></select>
+</nav></div></header>
+<main class="w">
+<h1 id="h1"></h1><p class="sub" data-i="tag"></p><span class="badge" data-i="priv"></span>
+<!-- AD SLOT (below header): paste your AdSense unit here once approved -->
+<section class="card">
+<div id="drop" tabindex="0" role="button"><b data-i="drop"></b><p data-i="limit"></p><button type="button" style="margin-top:12px" data-i="sel"></button>
+<input id="file" type="file" multiple accept="image/*,.heic,.heif,.avif,.webp" hidden></div>
+<div id="msg" role="alert"></div><ul id="list"></ul>
+<div class="opts" id="o-convert"><label><span data-i="to"></span><select id="to"><option value="jpg">JPG</option><option value="png">PNG</option><option value="webp">WEBP</option></select></label></div>
+<div class="opts" id="o-compress" hidden><label><span data-i="lvl"></span><select id="lvl"><option value="low" data-i="low"></option><option value="med" selected data-i="med"></option><option value="high" data-i="high"></option></select></label>
+<label><span data-i="tgt"></span><input id="tgt" type="number" min="5" placeholder="KB"><select id="tu"><option value="1024">KB</option><option value="1048576">MB</option></select></label>
+<label><span data-i="fmt"></span><select id="cf"><option value="jpg">JPG</option><option value="webp">WEBP</option></select></label></div>
+<div class="opts" id="o-resize" hidden><label><span data-i="pre"></span><select id="pre"><option value="">—</option><option value="1080x1080">Instagram post 1080×1080</option><option value="1080x1920">Instagram story 1080×1920</option><option value="1200x630">Facebook post 1200×630</option><option value="1600x900">X / Twitter 1600×900</option><option value="1280x720">YouTube 1280×720</option><option value="1200x627">LinkedIn 1200×627</option></select></label>
+<label><span data-i="w"></span><input id="rw" type="number" min="1" max="8000"></label><label><span data-i="h"></span><input id="rh" type="number" min="1" max="8000"></label>
+<label><input id="lock" type="checkbox" checked><span data-i="lock"></span></label>
+<label><span data-i="fmt"></span><select id="rf"><option value="jpg">JPG</option><option value="png">PNG</option><option value="webp">WEBP</option></select></label></div>
+<div class="act"><button id="reset" class="ghost" data-i="again"></button><button id="zip" class="ghost" hidden></button><button id="go" class="big" disabled></button></div>
+<div class="bar" id="bar" hidden><i></i></div>
+</section>
+<!-- AD SLOT (below tool): paste your AdSense unit here once approved -->
+<h2 id="ph"></h2><div id="pt"></div>
+<!-- AD SLOT (in content): paste your AdSense unit here once approved -->
+<h2 data-i="how"></h2><div class="steps"><div>1. <span data-i="s1"></span></div><div>2. <span data-i="s2"></span></div><div>3. <span data-i="s3"></span></div></div>
+<h2 data-i="more"></h2><div class="grid" id="links"></div>
+<h2 data-i="faq"></h2>
+<details><summary data-i="q1"></summary><p data-i="a1"></p></details><details><summary data-i="q2"></summary><p data-i="a2"></p></details><details><summary data-i="q3"></summary><p data-i="a3"></p></details>
+</main>
+<footer>© PIXORA · <span data-i="priv"></span></footer>
+
+
+
+<script type="module" src="/src/main.js"></script></body></html>
