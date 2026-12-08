@@ -8,6 +8,9 @@ const page = (key, v) => {
   const url = `${SITE}/${key}`, title = key ? `${v[1]} – PIXORA` : 'PIXORA – Free Image Converter, Compressor & Resizer'
   const desc = key ? v[2] : 'Convert HEIC, WebP, AVIF, PNG and JPG, compress images to a target size and resize them for social media. Free, private, in your browser.'
   return base.replaceAll('https://YOUR-DOMAIN.com/', url).replaceAll('https://YOUR-DOMAIN.com', SITE)
+    .replace(/(<link rel="canonical" href=")[^"]*/, `$1${url}`)
+    .replace(/(property="og:url" content=")[^"]*/, `$1${url}`)
+    .replace('"url": "https://pixora.joaslkj6.workers.dev/"', `"url": "${url}"`)
     .replace(/<title>.*?<\/title>/, `<title>${esc(title)}</title>`)
     .replace(/(name="description" content=")[^"]*/, `$1${esc(desc)}`)
     .replace(/(og:title" content=")[^"]*/, `$1${esc(title)}`)
@@ -23,5 +26,5 @@ for (const [key, v] of Object.entries(V)) {
 }
 const urls = Object.keys(V).map(k => `<url><loc>${SITE}/${k}</loc></url>`).join('')
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`)
-fs.writeFileSync('dist/robots.txt', `User-agent: *\\nAllow: /\\nSitemap: ${SITE}/sitemap.xml\\n`)
+fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`)
 console.log('SEO pages generated:', Object.keys(V).length)
