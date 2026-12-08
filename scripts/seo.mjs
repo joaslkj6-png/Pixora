@@ -1,7 +1,7 @@
 // Post-build: one static HTML per route (own title, description, canonical, OG, H1 + intro text) + sitemap.xml + robots.txt
 import fs from 'node:fs'
 import { V } from '../src/views.js'
-const SITE = (process.env.SITE_URL || 'https://YOUR-DOMAIN.com').replace(/\/$/, '')
+const SITE = (process.env.SITE_URL || 'https://pixora.joaslkj6.workers.dev').replace(/\/$/, '')
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 const base = fs.readFileSync('dist/index.html', 'utf8')
 const page = (key, v) => {
@@ -23,5 +23,5 @@ for (const [key, v] of Object.entries(V)) {
 }
 const urls = Object.keys(V).map(k => `<url><loc>${SITE}/${k}</loc></url>`).join('')
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`)
-fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`)
+fs.writeFileSync('dist/robots.txt', `User-agent: *\\nAllow: /\\nSitemap: ${SITE}/sitemap.xml\\n`)
 console.log('SEO pages generated:', Object.keys(V).length)
