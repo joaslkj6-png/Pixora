@@ -7,7 +7,7 @@ const base = fs.readFileSync('dist/index.html', 'utf8')
 const page = (key, v) => {
   const url = `${SITE}/${key}`, title = key ? `${v[1]} – PIXORA` : 'PIXORA – Free Image Converter, Compressor & Resizer'
   const desc = key ? v[2] : 'Convert HEIC, WebP, AVIF, PNG and JPG, compress images to a target size and resize them for social media. Free, private, in your browser.'
-  return base.replaceAll('https://YOUR-DOMAIN.com/', url).replaceAll('https://YOUR-DOMAIN.com', SITE)
+  return base.replaceAll('https://pixora.joaslkj6.workers.dev/, url).replaceAll('"https://pixora.joaslkj6.workers.dev/)
     .replace(/(<link rel="canonical" href=")[^"]*/, `$1${url}`)
     .replace(/(property="og:url" content=")[^"]*/, `$1${url}`)
     .replace('"url": "https://pixora.joaslkj6.workers.dev/"', `"url": "${url}"`)
