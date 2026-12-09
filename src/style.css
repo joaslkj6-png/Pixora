@@ -13,7 +13,7 @@ h1{font-size:clamp(1.8rem,6vw,2.8rem);text-align:center;margin:34px 0 6px;line-h
 .badge{display:table;margin:8px auto 22px;background:var(--soft);color:var(--pri);border-radius:99px;padding:3px 14px;font-size:.82rem;font-weight:600}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 6px 24px rgba(37,99,235,.08)}
 #drop{border:2px dashed var(--pri);border-radius:14px;padding:36px 16px;text-align:center;cursor:pointer;transition:.2s}#drop:hover,#drop.on{background:var(--soft)}#drop b{color:var(--pri);font-size:1.15rem}#drop p{margin:4px 0;color:var(--mut);font-size:.88rem}
-button,.btn{font:inherit;cursor:pointer;border:0;border-radius:12px;background:var(--pri);color:#fff;font-weight:700;padding:11px 20px;text-decoration:none;display:inline-block;transition:.15s}
+.pick{display:inline-block;margin-top:12px;padding:11px 20px;border-radius:12px;background:var(--pri);color:#fff;font-weight:700;font-size:1rem}\n:focus-visible{outline:3px solid var(--pri);outline-offset:3px}\nbutton,.btn{font:inherit;cursor:pointer;border:0;border-radius:12px;background:var(--pri);color:#fff;font-weight:700;padding:11px 20px;text-decoration:none;display:inline-block;transition:.15s}
 button:hover:not(:disabled),.btn:hover{background:var(--prih)}button:disabled{opacity:.4;cursor:not-allowed}.big{font-size:1.1rem;padding:15px 30px}
 .ghost{background:transparent;color:var(--pri);border:2px solid var(--pri)}.ghost:hover:not(:disabled){background:var(--soft)}
 ul{list-style:none;padding:0;margin:16px 0 0}li.it{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line);animation:f .25s}@keyframes f{from{opacity:0;transform:translateY(4px)}}
