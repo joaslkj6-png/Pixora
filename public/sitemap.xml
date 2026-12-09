@@ -1,41 +1,12 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/heic-to-jpg</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/webp-to-jpg</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/avif-to-jpg</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/png-to-jpg</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/jpg-to-png</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/image-compressor</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/compress-image-to-100kb</loc>
-  </url>
-
-  <url>
-    <loc>https://pixora.joaslkj6.workers.dev/resize-image</loc>
-  </url>
-
+  <url><loc>https://pixora.joaslkj6.workers.dev/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/heic-to-jpg/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/webp-to-jpg/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/avif-to-jpg/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/png-to-jpg/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/jpg-to-png/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/image-compressor/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/compress-image-to-100kb/</loc></url>
+  <url><loc>https://pixora.joaslkj6.workers.dev/resize-image/</loc></url>
 </urlset>

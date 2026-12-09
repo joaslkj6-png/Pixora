@@ -2,4 +2,4 @@
 "scripts":{"dev":"vite","build":"vite build && node scripts/seo.mjs","preview":"vite preview"},
 "engines":{"node":">=18"},
 "dependencies":{"heic2any":"^0.0.4","jszip":"^3.10.1"},
-"devDependencies":{"vite":"^6.0.0"}}
+"devDependencies":{"vite":"^6.4.6"}}
